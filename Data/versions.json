@@ -1,0 +1,210 @@
+[
+  {
+    "VersionNumber": "1.01",
+    "ReleaseDate": "Jan 26, 2018",
+    "ManifestId": "6935658810909714527",
+    "Description": "Launch Version"
+  },
+  {
+    "VersionNumber": "1.01 Hotfix",
+    "ReleaseDate": "Jan 30, 2018",
+    "ManifestId": "5082412423407821677"
+  },
+  {
+    "VersionNumber": "1.04",
+    "ReleaseDate": "Feb 28, 2018",
+    "ManifestId": "1119081222134015558"
+  },
+  {
+    "VersionNumber": "1.05",
+    "ReleaseDate": "Mar 16, 2018",
+    "ManifestId": "7036463864296081492"
+  },
+  {
+    "VersionNumber": "1.06",
+    "ReleaseDate": "Mar 28, 2018",
+    "ManifestId": "3241487947257132015",
+    "Description": "Added Bardock and Broly"
+  },
+  {
+    "VersionNumber": "1.08",
+    "ReleaseDate": "May 09, 2018",
+    "ManifestId": "126235429709090254"
+  },
+  {
+    "VersionNumber": "1.09",
+    "ReleaseDate": "May 30, 2018",
+    "ManifestId": "3202515360514838536",
+    "Description": "Added Fused Zamasu and Vegito (SSGSS)"
+  },
+  {
+    "VersionNumber": "1.10",
+    "ReleaseDate": "Jun 20, 2018",
+    "ManifestId": "3241851601588374399"
+  },
+  {
+    "VersionNumber": "1.11",
+    "ReleaseDate": "Aug 08, 2018",
+    "ManifestId": "5019672951188572557",
+    "Description": "Added Goku and Vegeta"
+  },
+  {
+    "VersionNumber": "1.12",
+    "ReleaseDate": "Sep 26, 2018",
+    "ManifestId": "403008586741981352",
+    "Description": "Added Cooler and Android 17"
+  },
+  {
+    "VersionNumber": "1.13",
+    "ReleaseDate": "Nov 28, 2018",
+    "ManifestId": "9147833258265154454"
+  },
+  {
+    "VersionNumber": "1.14",
+    "ReleaseDate": "Jan 30, 2019",
+    "ManifestId": "1621322317595962858",
+    "Description": "Added Jiren and Videl"
+  },
+  {
+    "VersionNumber": "1.15",
+    "ReleaseDate": "Mar 27, 2019",
+    "ManifestId": "611232123741108106"
+  },
+  {
+    "VersionNumber": "1.16",
+    "ReleaseDate": "Apr 03, 2019",
+    "ManifestId": "5186431730354981157"
+  },
+  {
+    "VersionNumber": "1.17",
+    "ReleaseDate": "May 08, 2019",
+    "ManifestId": "9212368333544572018",
+    "Description": "Added Goku (GT)"
+  },
+  {
+    "VersionNumber": "1.18",
+    "ReleaseDate": "Aug 07, 2019",
+    "ManifestId": "6770791895344755966",
+    "Description": "Added Janemba"
+  },
+  {
+    "VersionNumber": "1.19",
+    "ReleaseDate": "Sep 25, 2019",
+    "ManifestId": "7421332260922260677",
+    "Description": "Added Gogeta (SSGSS)"
+  },
+  {
+    "VersionNumber": "1.20",
+    "ReleaseDate": "Dec 04, 2019",
+    "ManifestId": "4281651707106193565",
+    "Description": "Added Broly (DBS)"
+  },
+  {
+    "VersionNumber": "1.21",
+    "ReleaseDate": "Feb 25, 2020",
+    "ManifestId": "4322009966392951178",
+    "Description": "Added Kefla"
+  },
+  {
+    "VersionNumber": "1.23",
+    "ReleaseDate": "May 19, 2020",
+    "ManifestId": "993954076323244528",
+    "Description": "Added Goku (Ultra Instinct)"
+  },
+  {
+    "VersionNumber": "1.24",
+    "ReleaseDate": "Jun 26, 2020",
+    "ManifestId": "2943629149678906244"
+  },
+  {
+    "VersionNumber": "1.25",
+    "ReleaseDate": "Sep 16, 2020",
+    "ManifestId": "1210098783099047582",
+    "Description": "Added Master Roshi"
+  },
+  {
+    "VersionNumber": "1.26",
+    "ReleaseDate": "Jan 13, 2021",
+    "ManifestId": "1456560924787011033",
+    "Description": "Added Super Baby 2"
+  },
+  {
+    "VersionNumber": "1.27",
+    "ReleaseDate": "Mar 10, 2021",
+    "ManifestId": "7644305678669326808",
+    "Description": "Added Gogeta (SS4)"
+  },
+  {
+    "VersionNumber": "1.28",
+    "ReleaseDate": "Aug 10, 2021",
+    "ManifestId": "4326762010867308593"
+  },
+  {
+    "VersionNumber": "1.29",
+    "ReleaseDate": "Sep 01, 2021",
+    "ManifestId": "2754884391719733302"
+  },
+  {
+    "VersionNumber": "1.30",
+    "ReleaseDate": "Feb 24, 2022",
+    "ManifestId": "4405412278284636545",
+    "Description": "Added Android 21 (Lab Coat)"
+  },
+  {
+    "VersionNumber": "1.31",
+    "ReleaseDate": "Jun 29, 2022",
+    "ManifestId": "4755841314673990244"
+  },
+  {
+    "VersionNumber": "1.32",
+    "ReleaseDate": "May 23, 2023",
+    "ManifestId": "1292828285501246826"
+  },
+  {
+    "VersionNumber": "1.33",
+    "ReleaseDate": "Aug 23, 2023",
+    "ManifestId": "5020779931439495404"
+  },
+  {
+    "VersionNumber": "1.35",
+    "ReleaseDate": "Feb 29, 2024",
+    "ManifestId": "3381146986504848183",
+    "Description": "Rollback update"
+  },
+  {
+    "VersionNumber": "1.36",
+    "ReleaseDate": "Apr 19, 2024",
+    "ManifestId": "4429124631916876092"
+  },
+  {
+    "VersionNumber": "1.37",
+    "ReleaseDate": "Jun 25, 2024",
+    "ManifestId": "4757250221878199021"
+  },
+  {
+    "VersionNumber": "1.38",
+    "ReleaseDate": "Sep 04, 2024",
+    "ManifestId": "8079912243422982324"
+  },
+  {
+    "VersionNumber": "1.40",
+    "ReleaseDate": "Oct 11, 2025",
+    "ManifestId": "8208182212745333905"
+  },
+  {
+    "VersionNumber": "1.41",
+    "ReleaseDate": "Oct 30, 2025",
+    "ManifestId": "6678602106109558836"
+  },
+  {
+    "VersionNumber": "1.42",
+    "ReleaseDate": "Dec 05, 2025",
+    "ManifestId": "2070638098678035749"
+  },
+  {
+    "VersionNumber": "1.50",
+    "ReleaseDate": "Apr 21, 2026",
+    "ManifestId": "852949778273295123",
+    "Description": "Added Goku (Daima)"
+  }
+]
