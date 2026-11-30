@@ -13,7 +13,7 @@ It also allows users to select and validate their game installation directory, r
 My purpose for writing this software was to take a repetitive manual process and turn it into a more accessible application.
 I also wanted to gain practical experience with C# by working with classes, objects, methods, loops, conditional statements, JSON serialization, file operations, and asynchronous programming.
 
-[Software Demo Video](https://youtu.be/2omGG-YpvP8)
+[Software Demo Video](https://youtu.be/4MI1b7qKJTc)
 
 # Development Environment
 
